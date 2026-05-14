@@ -661,4 +661,4 @@ if __name__ == '__main__':
     print("📍 http://localhost:5000")
     print("🔑 Admin: admin@lora.ai / admin123")
     print("💡 Aggiungi OPENROUTER_API_KEY=sk-or-... nel terminale\n")
-    app.run(debug=True, port=5000)
+    app.run(debug=False, port=int(os.environ.get('PORT', 5000)), host='0.0.0.0')
